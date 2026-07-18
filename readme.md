@@ -33,8 +33,5 @@ The project was developed as a beginner-level JavaScript project and serves as a
 - [OpenWeather API](https://openweathermap.org/api) for weather data retrieval.
 - [Unsplash API](https://unsplash.com/developers) for dynamic city images.
 
-## Credits
-
-- [**GreatStack**](https://www.youtube.com/@GreatStackDev)
 
 
